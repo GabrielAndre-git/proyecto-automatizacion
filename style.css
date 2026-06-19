@@ -1,0 +1,181 @@
+/* Reset y Configuración Base */
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+body, html {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #0d1117; /* Fondo negro azulado profundo */
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: #c9d1d9;
+}
+
+/* Centrado Absoluto del Panel en el Celular */
+.main-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    width: 100%;
+    padding: 20px;
+}
+
+/* Tarjeta Principal del Panel */
+.control-container {
+    width: 100%;
+    max-width: 400px;
+    background-color: #161b22; /* Negro grisáceo */
+    border: 1px solid #30363d;   /* Borde sutil formal */
+    border-radius: 12px;
+    padding: 30px 24px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+}
+
+/* Tipografía Formal del Encabezado */
+.panel-header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.panel-header h1 {
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    color: #58a6ff; /* Azul técnico */
+    margin: 0 0 6px 0;
+}
+
+.panel-subtitle {
+    font-size: 10px;
+    color: #8b949e;
+    letter-spacing: 1px;
+    margin: 0;
+}
+
+/* Módulo de Conexión */
+.connection-block {
+    background-color: #0d1117;
+    border: 1px dashed #30363d;
+    border-radius: 6px;
+    padding: 15px;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.status-indicator {
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    color: #8b949e;
+    margin: 0 0 12px 0;
+}
+
+/* Títulos de Sección Internos */
+.interface-section {
+    margin-bottom: 22px;
+}
+
+.section-title {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    color: #58a6ff;
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+
+/* Estructura de Botones */
+.action-column {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.action-row {
+    display: flex;
+    gap: 12px;
+}
+
+/* Botón Maestro (Estilo Base) */
+.btn {
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    padding: 14px;
+    border-radius: 6px;
+    border: 1px solid transparent;
+    cursor: pointer;
+    text-transform: uppercase;
+    transition: background-color 0.15s, border-color 0.15s;
+    touch-action: manipulation;
+    width: 100%;
+}
+
+/* Estados Dinámicos de la Paleta Azul/Negro */
+.btn-connect {
+    background-color: transparent;
+    color: #58a6ff;
+    border-color: #1f6feb;
+}
+.btn-connect:active { background-color: rgba(88, 166, 255, 0.1); }
+
+.btn-start {
+    background-color: #1f6feb; /* Azul primario */
+    color: #ffffff;
+    border-color: #388bfd;
+}
+.btn-start:active { background-color: #0e59ca; }
+
+.btn-pause {
+    background-color: #21262d; /* Negro formal */
+    color: #c9d1d9;
+    border-color: #30363d;
+}
+.btn-pause:active { background-color: #2d333b; }
+
+.btn-reset {
+    background-color: #21262d;
+    color: #f85149; /* Rojo tenue de advertencia, formalizado */
+    border-color: rgba(248, 81, 73, 0.3);
+}
+.btn-reset:active { background-color: rgba(248, 81, 73, 0.1); }
+
+.btn-manual {
+    background-color: #0d1117;
+    color: #58a6ff;
+    border-color: #30363d;
+    padding: 18px; /* Mayor área de interacción */
+}
+.btn-manual:active { background-color: #161b22; border-color: #58a6ff; }
+
+/* Estilos de los Botones de Visualización */
+.btn-display-mode {
+    background-color: #21262d;
+    color: #58a6ff;
+    border-color: #30363d;
+}
+.btn-display-mode:active { background-color: #30363d; }
+
+.btn-rojo {
+    background-color: transparent;
+    color: #f85149;
+    border-color: rgba(248, 81, 73, 0.4);
+}
+.btn-rojo:active { background-color: rgba(248, 81, 73, 0.1); }
+
+.btn-amarillo {
+    background-color: transparent;
+    color: #d29922;
+    border-color: rgba(210, 153, 34, 0.4);
+}
+.btn-amarillo:active { background-color: rgba(210, 153, 34, 0.1); }
+
+.btn-azul {
+    background-color: transparent;
+    color: #58a6ff;
+    border-color: rgba(88, 166, 255, 0.4);
+}
+.btn-azul:active { background-color: rgba(88, 166, 255, 0.1); }

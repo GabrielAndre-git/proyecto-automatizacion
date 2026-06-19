@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel de Control - Automatización Industrial</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="main-wrapper">
+        <div class="control-container">
+            
+            <header class="panel-header">
+                <h1>CONTROL DE PLANTA</h1>
+                <p class="panel-subtitle">BANDA TRANSPORTADORA & BRAZO ROBÓTICO</p>
+            </header>
+            
+            <section class="connection-block">
+                <p id="status" class="status-indicator">ESTADO: DESCONECTADO</p>
+                <button id="connectBtn" class="btn btn-connect" onclick="gestionarConexion()">
+                    CONECTAR INTERFAZ BLE
+                </button>
+            </section>
+
+            <section class="interface-section">
+                <h2 class="section-title">Control Operativo (Modo Auto)</h2>
+                <div class="action-column">
+                    <button id="btnIniciar" class="btn btn-start" onclick="enviarComando('S')">REANUDAR PROCESO</button>
+                    <button id="btnPausar" class="btn btn-pause" onclick="enviarComando('P')">INTERRUMPIR SISTEMA</button>
+                    <button id="btnReiniciar" class="btn btn-reset" onclick="enviarComando('R')">REINICIAR CONTADORES</button>
+                </div>
+            </section>
+
+            <section class="interface-section">
+                <h2 class="section-title">Tracción Manual de Banda</h2>
+                <div class="action-row">
+                    <button id="btnAtras" class="btn btn-manual" onclick="enviarComando('B')">RETROCEDER</button>
+                    <button id="btnAdelante" class="btn btn-manual" onclick="enviarComando('F')">ADELANTAR</button>
+                </div>
+            </section>
+
+            <section class="interface-section">
+                <h2 class="section-title">Visualización en Display</h2>
+                <div class="action-column">
+                    <button id="btnVerTotal" class="btn btn-display-mode" onclick="enviarComando('T')">MOSTRAR TOTALES</button>
+                    <div class="action-row">
+                        <button id="btnVerRojo" class="btn btn-rojo" onclick="enviarComando('1')">ROJOS</button>
+                        <button id="btnVerAmarillo" class="btn btn-amarillo" onclick="enviarComando('2')">AMARILLOS</button>
+                        <button id="btnVerAzul" class="btn btn-azul" onclick="enviarComando('3')">AZULES</button>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
